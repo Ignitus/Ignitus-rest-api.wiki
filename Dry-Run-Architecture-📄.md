@@ -139,3 +139,4 @@ Our MongoDB Architecture.
 
 ## Resources:
 https://stackoverflow.com/questions/2839725/schema-design-for-a-social-network
+https://www.mongodb.com/blog/post/6-rules-of-thumb-for-mongodb-schema-design-part-1
