@@ -52,16 +52,39 @@ Our MongoDB Architecture.
     ],
     "about": null,
     "shortHeadline": null,
-    "recommendations": [],
-    "researchFields": [],
+    "recommendations":{
+      received: [
+        {
+          by: { type: String },
+          content: { type: String },
+          date: null
+        }
+      ],
+      given: [
+        {
+          to: { type: String },
+          content: { type: String },
+          date: null
+        }
+      ]
+    },
+    "researchArea": [],
     "experience": [],
-    "publications": [],
+    "publications": [
+    {
+      name: null,
+      startDate: null,
+      endDate: null,
+      description: null,
+      tags: [],
+      link: null,
+    }, ...],
     "education": [{
      "school": null,
      "degree": null,
      "fieldOfStudy": null,
-     "startYear": null,
-     "endYear": null,
+     "startDate": null,
+     "endDate": null,
      "grade": null,
      "description": null,
      "media": null,
@@ -87,7 +110,7 @@ Our MongoDB Architecture.
     "_id": {
         "$oid": "5e6c19307dfa310017bd0345"
     },
-    "resume"; null,
+    "curriculumVitae": null,
     "savedOpportunity": [{ id: 1 }, { id: 2 }],
     "__v": 0
 }
@@ -99,7 +122,6 @@ Our MongoDB Architecture.
     "_id": {
         "$oid": "5e98bc27e02bff55714de80f"
     },
-    "email": "divyanshu.r@outlook.com",
     "__v": 0
 }
 ```
@@ -111,13 +133,20 @@ Our MongoDB Architecture.
     "_id": {
         "$oid": "5e9756773df8df0017c34ba3"
     },
+    title: null,
     "applicants" : [
-     {"username" : "john", "status" : "accepted"},
-     {"username" : "paul", "status" : "pending"}
+     ids of student, ...
     ],
-    offeredBy: { type: String, required: true },
-    details: { type: String, required: true },
-    documentsRequired: { type: String, required: true }
+    offeredBy: null,
+    decription: { type: String, required: true },
+    summary: { type: String, required: true },
+    location: null,
+    opportunityType: null,
+    researchFields: null,
+    stipend: null,
+    datePosted: null,
+    
+
     "__v": 0
 }
 
